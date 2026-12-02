@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <sub><b>Toolkit:</b> <b>pe-walker</b> · <a href="https://github.com/sheratonc/pe-diff">pe-diff</a> · <a href="https://github.com/sheratonc/rtti-dump">rtti-dump</a> · <a href="https://github.com/sheratonc/vtable-dump">vtable-dump</a> · <a href="https://github.com/sheratonc/pattern-scan">pattern-scan</a> · <a href="https://github.com/sheratonc/unwind-map">unwind-map</a></sub>
+  <sub><b>Toolkit:</b> <b>pe-walker</b> · <a href="https://github.com/sheratonc/pe-diff">pe-diff</a> · <a href="https://github.com/sheratonc/rtti-dump">rtti-dump</a> · <a href="https://github.com/sheratonc/vtable-dump">vtable-dump</a> · <a href="https://github.com/sheratonc/pattern-scan">pattern-scan</a> · <a href="https://github.com/sheratonc/unwind-map">unwind-map</a> · <a href="https://github.com/sheratonc/rich-header">rich-header</a> · <a href="https://github.com/sheratonc/insn-len">insn-len</a> · <a href="https://github.com/sheratonc/clr-meta">clr-meta</a></sub>
 </p>
 
 `pe-walker` prints the structure of a Portable Executable (`.exe`, `.dll`, `.sys`): the DOS and NT headers, the optional header, the section table, and every imported and exported function. It is a quick-look tool for when you want the layout of a binary without opening a full reverse engineering suite, and a readable reference implementation for anyone learning PE/COFF.
